@@ -59,9 +59,11 @@ public class Node
     public int GetHeight()
     {
         // TODO Start Problem 4
-        Left is not null ? Left.GetHeight() : 0
-        Right is not null ? Right.GetHeight() : 0
-        1 + Math.Max(leftHeight, rightHeight)
-        return 0; // Replace this line with the correct return statement(s)
+        
+        
+        int leftHeight =Left is not null ? Left.GetHeight() : 0;
+        int rightHeight = Right is not null ? Right.GetHeight() : 0;
+        return 1 + Math.Max(leftHeight, rightHeight);
+       
     }
 }
